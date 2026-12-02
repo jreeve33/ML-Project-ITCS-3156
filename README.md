@@ -23,3 +23,4 @@ This repository contains coursework and projects completed for an Introduction t
 The repository is organized into folders containing a Jupyter notebook & dataset.
 
 ## Goal
+The purpose of this repository is to demonstrate my understanding and practical application of introductory ML techniques.
